@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mamta Yadav | Full Stack Engineer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root{
+      --bg:#f6f8fb; --text:#1f2937; --muted:#6b7280;
+      --brand:#0a4da3; --brand-600:#083a7a; --card:#fff;
+      --shadow:0 10px 25px rgba(2,12,27,.06); --radius:16px;
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.6}
+    .container{max-width:1100px; margin:0 auto; padding:0 20px}
+    /* Nav */
+    nav{position:sticky; top:0; z-index:50; backdrop-filter:blur(6px); background:rgba(255,255,255,.85); border-bottom:1px solid #e5e7eb}
+    .nav-inner{display:flex; align-items:center; justify-content:space-between; height:60px}
+    .nav-links a{margin-left:18px; text-decoration:none; color:#374151; font-weight:600}
+    .nav-links a:hover{color:var(--brand)}
+    /* Hero */
+    header{background:linear-gradient(135deg,#0a4da3,#083a7a); color:#fff; padding:80px 0}
+    .hero{display:grid; grid-template-columns:1.1fr .9fr; gap:30px; align-items:center}
+    @media(max-width:900px){.hero{grid-template-columns:1fr; text-align:center}}
+    .hero h1{margin:0 0 10px; font-size:clamp(28px,4vw,44px)}
+    .badge{display:inline-block; margin:6px 8px 0 0; padding:6px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.35); background:rgba(255,255,255,.12); font-size:13px}
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:12px 18px; border-radius:10px; font-weight:700; text-decoration:none; box-shadow:var(--shadow)}
+    .btn-primary{background:#fff; color:var(--brand-600)}
+    .btn-secondary{background:rgba(255,255,255,.12); color:#fff; border:1px solid rgba(255,255,255,.3)}
+    /* Sections & grids */
+    section{padding:76px 0}
+    h2{font-size:clamp(22px,3vw,32px); margin:0 0 8px; text-align:center; color:#0b3e82}
+    .section-sub{color:var(--muted); text-align:center; margin:0 0 28px}
+    .grid{display:grid; gap:22px}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .grid-2{grid-template-columns:repeat(2,1fr)}
+    @media(max-width:900px){.grid-3,.grid-2{grid-template-columns:1fr}}
+    .card{background:var(--card); border:1px solid #eef2f7; border-radius:var(--radius); padding:22px; box-shadow:var(--shadow)}
+    .card:hover{transform:translateY(-2px); transition:.2s ease; box-shadow:0 12px 30px rgba(2,12,27,.09)}
+    .muted{color:var(--muted)}
+    /* About photo */
+    .about-grid{display:grid; grid-template-columns:1.1fr .9fr; gap:28px; align-items:center}
+    @media(max-width:900px){.about-grid{grid-template-columns:1fr}}
+    .headshot{width:100%; max-width:140px; height:140px; border-radius:50%; border:2px solid #e5e7eb; object-fit:cover; display:block; margin:0 auto}
+    /* Social icons row */
+    .social-row{display:flex; justify-content:center; gap:14px; margin-top:20px}
+    .social-icon{width:44px; height:44px; display:inline-flex; align-items:center; justify-content:center; border-radius:999px; background:#fff; border:1px solid #e5e7eb; box-shadow:var(--shadow)}
+    .social-icon:hover{transform:translateY(-2px)}
+    .email{color:#083a7a} .linkedin{color:#0a66c2} .instagram{color:#e4405f}
+    /* Contact */
+    .contact-card{display:grid; grid-template-columns:1.2fr .8fr; gap:18px; align-items:stretch}
+    @media(max-width:900px){.contact-card{grid-template-columns:1fr}}
+    form{background:#fff; border:1px solid #eef2f7; border-radius:var(--radius); padding:20px; box-shadow:var(--shadow)}
+    label{font-weight:600}
+    input,textarea{width:100%; padding:12px 14px; border:1px solid #e5e7eb; border-radius:12px; margin-top:8px; font:inherit}
+    textarea{min-height:120px; resize:vertical}
+    .submit{margin-top:10px}
+    footer{padding:28px 0; background:#083a7a; color:#e8f0ff; text-align:center}
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav>
+    <div class="container nav-inner">
+      <div style="font-weight:800;color:#083a7a"><i class="fa-solid fa-code" style="color:#0a4da3"></i> Mamta Yadav</div>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header>
+    <div class="container hero">
+      <div>
+        <h1>Full Stack Engineer building reliable, scalable web apps</h1>
+        <p>5+ years of experience delivering Angular/React frontends and .NET Core backends on Azure — fast, secure, and mobile-first.</p>
+        <div>
+          <span class="badge">Angular</span>
+          <span class="badge">React</span>
+          <span class="badge">.NET Core</span>
+          <span class="badge">Azure</span>
+        </div>
+        <div style="margin-top:22px">
+          <a class="btn btn-primary" href="#contact"><i class="fa-regular fa-paper-plane"></i>Get a Quote</a>
+          <a class="btn btn-secondary" href="#portfolio"><i class="fa-regular fa-images"></i>View Work</a>
+        </div>
+      </div>
+      <div class="card" style="background:#0b3e82;color:#eaf2ff">
+        <h3 style="margin:0 0 8px">Trusted by Brands</h3>
+        <ul style="margin:0; padding-left:18px; line-height:1.9">
+          <li>AuthX — Enterprise Authentication</li>
+          <li>Investindustrial — Investment Group</li>
+          <li>Abbott Family — Mobile Rewards</li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT (with photo) -->
+  <section id="about">
+    <div class="container about-grid">
+      <div>
+        <h2>About Me</h2>
+        <p class="section-sub">Full Stack Engineer • Angular • React • Azure • .NET Core</p>
+        <p>I build high-performing websites and web apps that look premium and scale. From UX to backend APIs and cloud deployment, I focus on clean code, accessibility, performance, and measurable results.</p>
+      </div>
+      <div>
+        <!-- Put your image file in the same folder and name it exactly: mamta-profile.jpg -->
+        <img class="headshot" src="mamta-profile.jpg" alt="Portrait of Mamta Yadav">
+      </div>
+    </div>
+  </section>
+
+  <!-- CORE SERVICES -->
+  <section id="services">
+    <div class="container">
+      <h2>Services</h2>
+      <p class="section-sub">End-to-end delivery from concept to launch and beyond.</p>
+      <div class="grid grid-3">
+        <div class="card"><h3>Custom Web Apps</h3><p class="muted">Angular/React frontends + .NET Core APIs with clean architecture.</p></div>
+        <div class="card"><h3>Responsive Web Design</h3><p class="muted">Mobile-first UI with accessibility and SEO foundations.</p></div>
+        <div class="card"><h3>Cloud on Azure</h3><p class="muted">App Service, Functions, Storage, CI/CD, monitoring.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" style="background:#fff">
+    <div class="container">
+      <h2>Skills & Tech Stack</h2>
+      <p class="section-sub">5 years of industry experience • Full Stack Engineer</p>
+      <div class="grid grid-3">
+        <div class="card"><h3>Frontend</h3><p class="muted">Angular, React, TypeScript, HTML5/CSS3, Responsive UI, Accessibility (WCAG)</p></div>
+        <div class="card"><h3>Backend</h3><p class="muted">.NET Core (C#), REST APIs, Authentication/Authorization, SQL</p></div>
+        <div class="card"><h3>Cloud & DevOps</h3><p class="muted">Azure (App Service, Functions, Storage), Docker, Git, CI/CD</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <div class="container">
+      <h2>Selected Work</h2>
+      <p class="section-sub">A snapshot of recent projects. More on request.</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3><a href="https://www.authx.com/" target="_blank" rel="noopener">AuthX</a></h3>
+          <p class="muted">Enterprise authentication platform improving security and UX at scale.</p>
+          <a class="btn" style="background:#fff;color:#0a4da3;border:1px solid #0a4da3" href="https://www.authx.com/" target="_blank" rel="noopener"><i class="fa-regular fa-eye"></i> View Site</a>
+        </div>
+        <div class="card">
+          <h3><a href="https://www.investindustrial.com/" target="_blank" rel="noopener">Investindustrial</a></h3>
+          <p class="muted">Corporate website for an international investment group with investor-first UX.</p>
+          <a class="btn" style="background:#fff;color:#0a4da3;border:1px solid #0a4da3" href="https://www.investindustrial.com/" target="_blank" rel="noopener"><i class="fa-regular fa-eye"></i> View Site</a>
+        </div>
+        <div class="card">
+          <h3><a href="https://www.family.abbott/my-en/get-rewarded.html" target="_blank" rel="noopener">Abbott Family — Get Rewarded</a></h3>
+          <p class="muted">Mobile-compatible reward page optimized for engagement and accessibility.</p>
+          <a class="btn" style="background:#fff;color:#0a4da3;border:1px solid #0a4da3" href="https://www.family.abbott/my-en/get-rewarded.html" target="_blank" rel="noopener"><i class="fa-regular fa-eye"></i> View Page</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS + SOCIAL -->
+  <section id="testimonials" style="background:#fff">
+    <div class="container">
+      <h2>Testimonials</h2>
+      <p class="section-sub">What clients say about working together.</p>
+      <div class="grid grid-2">
+        <div class="card"><p>“Mamta delivered a premium site that actually converts. Communication was fast and clear.”</p><div class="muted">— Priya S., DTC Brand Owner</div></div>
+        <div class="card"><p>“Performance tuning cut our load time nearly in half. Highly recommend.”</p><div class="muted">— Raj K., Real Estate Manager</div></div>
+        <div class="card"><p>“Solid full-stack skills across Angular, React and .NET Core. Clean handoff, shipped early.”</p><div class="muted">— Ankit M., Product Lead</div></div>
+      </div>
+
+      <div class="social-row">
+        <a class="social-icon email" href="mailto:mamta.ya26@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a class="social-icon linkedin" href="https://www.linkedin.com/in/mamta-yadav-747554107/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a class="social-icon instagram" href="https://www.instagram.com/naxelixdigitalsolution/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <h2>Let’s Work Together</h2>
+      <p class="section-sub">Share your goals — get a tailored roadmap and quote within 24 hours.</p>
+
+      <div class="contact-card">
+        <!-- WORKING EMAIL FORM (mailto, no backend required) -->
+        <form id="contact-form" action="#" method="POST" data-email="mamta.ya26@gmail.com">
+          <label for="name">Name</label>
+          <input id="name" name="name" placeholder="Your name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="message">Project Brief</label>
+          <textarea id="message" name="message" placeholder="Tell me about your project, timelines and budget range…" required></textarea>
+          <button class="btn btn-primary submit" type="submit"><i class="fa-regular fa-paper-plane"></i> Send Message</button>
+          <p id="form-status" class="muted" style="margin-top:10px"></p>
+        </form>
+
+        <div class="card" style="display:flex;flex-direction:column;justify-content:center">
+          <h3 style="margin:0 0 8px">Direct Contact</h3>
+          <p class="muted" style="margin:0 0 8px">Prefer chat? Reach me any time.</p>
+          <p style="margin:6px 0"><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/919987200797" target="_blank" rel="noopener">+91-99872 00797</a></p>
+          <p style="margin:6px 0"><i class="fa-solid fa-envelope"></i> <a href="mailto:mamta.ya26@gmail.com">mamta.ya26@gmail.com</a></p>
+          <p style="margin:6px 0"><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/mamta-yadav-747554107/" target="_blank" rel="noopener">linkedin.com/in/mamta-yadav-747554107</a></p>
+          <p style="margin:6px 0"><i class="fa-brands fa-instagram"></i> <a href="https://www.instagram.com/naxelixdigitalsolution/" target="_blank" rel="noopener">instagram.com/naxelixdigitalsolution</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer><div class="container">© 2025 Mamta Yadav • Web solutions</div></footer>
+
+  <script>
+    // Mailto-only submit that works anywhere (no “form not found”)
+    (function(){
+      const form = document.getElementById('contact-form');
+      const status = document.getElementById('form-status');
+      if(!form) return;
+
+      function openMail(){
+        const to = form.dataset.email || 'mamta.ya26@gmail.com';
+        const name = encodeURIComponent((document.getElementById('name').value || '').trim());
+        const email = encodeURIComponent((document.getElementById('email').value || '').trim());
+        const msg = encodeURIComponent((document.getElementById('message').value || '').trim());
+        const subject = `New Inquiry from ${name}`;
+        const body = `Name: ${name}%0AEmail: ${email}%0A%0A${msg}`;
+        window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+        if(status) status.textContent = 'Opening your email app… If nothing opens, email me directly at ' + to;
+      }
+
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        if(!document.getElementById('name').value || !document.getElementById('email').value || !document.getElementById('message').value){
+          status.textContent = 'Please fill in all fields.';
+          return;
+        }
+        openMail();
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>
